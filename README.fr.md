@@ -69,7 +69,7 @@ Ou :
   [uv](https://docs.astral.sh/uv/), qui apporte son propre Python :
 
 ```bash
-curl -LsSf https://raw.githubusercontent.com/LECOQQ/qbit-ops/v0.7.2/scripts/install.sh | sh # x-release-please-version
+curl -LsSf https://raw.githubusercontent.com/LECOQQ/qbit-ops/v0.7.3/scripts/install.sh | sh # x-release-please-version
 ```
 
 L'extension MCP, l'empreinte du script, la provenance de l'image,
